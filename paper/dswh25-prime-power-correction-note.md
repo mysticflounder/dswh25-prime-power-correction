@@ -1,7 +1,7 @@
 ---
 title: "A correction to a prime-power formula for modular Schur numbers"
 author: Adam McKenna
-date: "December 2026 — draft"
+date: "December 2026"
 abstract: |
   Theorem 8 of D'orville, Sim, Wong, and Ho, *Integers* 25 (2025), #A62,
   gives a formula for modular Schur numbers at prime-power moduli. We show

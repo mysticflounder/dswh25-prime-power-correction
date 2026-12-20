@@ -4,8 +4,11 @@ This repository holds a note by Adam McKenna (2026) that corrects Theorem 8 and 
 J. D'orville, K. A. Sim, K. B. Wong and C. K. Ho, "Modular generalizations of Schur numbers",
 *Integers* 25 (2025), #A62. It also holds the PDF of the note and the three audit reports on it.
 
-The note is a draft. The date field of its title block reads "December 2026 — draft", and that
-wording is unchanged here.
+Version 1.0.0 of the note is published here. In the source project's committed version of
+2026-12-19 (`d3a875371`), the date field of its title block read "December 2026 — draft". The word
+"draft" was removed for version 1.0.0, which differs from that commit in this line only (apart
+from the notation rewrites described under Provenance). Removing the word does not change the
+audit status: the note is audited and not CERTIFIED (see "Audit status" below).
 
 AI assistance: the note and the audit reports were produced with AI assistance, and the three
 audits were performed by model agents, not by human referees. The audit reports are written in
@@ -176,8 +179,10 @@ pandoc defaults are not changed, so the line runs into the right margin.
 SHA-256 values of the note:
 
 - Working copy in the source project, and the version published here before the
-  rewrites: `c2563d04b6e4d3960da2104d32c8930183b38dab3e558f75c75f17850d39919c` (660 lines), the committed version of
-  2026-12-19 (`d3a875371`). The two earlier committed versions have SHA-256
+  rewrites: `2636eeea77e7c6987f05693c18c70cdc83e631fd71a5a28fd615ec846a063669` (660 lines), the committed version of
+  2026-12-20 (`0ba54b0c4`). It differs from the committed version of 2026-12-19
+  (`d3a875371`, SHA-256 `c2563d04b6e4d3960da2104d32c8930183b38dab3e558f75c75f17850d39919c`) in the date line only: the
+  word "draft" was removed for version 1.0.0. Two earlier committed versions have SHA-256
   `cde4a9606f8cb7ccc74f6549c74663c40bd2dca0b09d60ee74896452821c5781` (2026-09-01, `792a1defd`) and
   `7ef8d4e0556e739df34e4a92cacb733840c6149b376d285de30d934a302be288` (2026-10-20, `da017251e`).
 - The first 2026-12-19 report pins the audited version `f6eb200e5e6b686cd6d6f2aa0b0ce9f5ea11d0a587feb53f3a01145c775811c7`, and the
@@ -192,12 +197,12 @@ SHA-256 values of the note:
 | File | Copy | SHA-256 of the source (first 16 hex digits) | SHA-256 of the file here (first 16) |
 |---|---|---|---|
 | `LICENSE` | identical | `b40930bbcf80744c…` | `b40930bbcf80744c…` |
-| `paper/dswh25-prime-power-correction-note.md` | one sentence and the math notation rewritten | `c2563d04b6e4d396…` | `ffe40fd32082ffeb…` |
+| `paper/dswh25-prime-power-correction-note.md` | one sentence and the math notation rewritten | `2636eeea77e7c698…` | `0c88afdd898283fe…` |
 | `paper/skeptic-dswh25-prime-power-correction-note-2026-10-11.md` | private names and math notation rewritten | `a7d27bdf720b95f0…` | `c5c1f9f93f9670d4…` |
 | `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19.md` | private names and math notation rewritten | `ffedfa9a7054ada0…` | `95cda2092fcae948…` |
 | `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19-2.md` | private names and math notation rewritten | `41a2aa8f2497ed64…` | `4127abd3c42966df…` |
-| `paper/dswh25-prime-power-correction-note.tex` | generated from the note | — | `71949b2ccec7b829…` |
-| `paper/dswh25-prime-power-correction-note.pdf` | generated from the note | — | `ddc0bbdbd9227e86…` |
+| `paper/dswh25-prime-power-correction-note.tex` | generated from the note | — | `d00d9b2d85eb5dd7…` |
+| `paper/dswh25-prime-power-correction-note.pdf` | generated from the note | — | `63e4816ac1a8c1f2…` |
 
 ## Citation and archive
 
