@@ -6,6 +6,7 @@ authors:
     given-names: Adam
 repository-code: "https://github.com/mysticflounder/dswh25-prime-power-correction"
 license: Apache-2.0
+doi: 10.5281/zenodo.25440463
 version: "1.0.0"
 date-released: 2026-12-20
 keywords:

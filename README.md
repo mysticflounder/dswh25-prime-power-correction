@@ -239,9 +239,11 @@ SHA-256 values of the note:
 
 ## Citation and archive
 
-`CITATION.cff` cites the repository. Zenodo archives each GitHub release of this repository and
-assigns the DOI of the archive. The DOI of the release `v1.0.0` is added to this section and to
-`CITATION.cff` in a later commit; until then this repository records no DOI.
+Archive: Zenodo, DOI [10.5281/zenodo.25440463](https://doi.org/10.5281/zenodo.25440463) (all
+versions). Version 1.0.0 (release `v1.0.0`):
+[10.5281/zenodo.25440464](https://doi.org/10.5281/zenodo.25440464). The archived `v1.0.0`
+snapshot predates these DOI lines; apart from the README and `CITATION.cff` it holds the same
+files. `CITATION.cff` gives the DOI of all versions.
 
 ## License
 
