@@ -545,7 +545,7 @@ proofs of Theorems 6 and 7 cite neither Lemma 2 nor Theorem 8.
 |---|---|---|
 | Lemma 2(1) | Not affected by this error | Its written proof uses the congruence (2), $\gcd(b-a,p^i)=1$ and $t\le p^i-1\le\ell$, and does not use part 2. |
 | Lemma 2(2) | False as printed | $\lbrace 2,6\rbrace $ at $(p,i,\ell)=(2,3,8)$ satisfies its hypotheses and is safe. |
-| Forward reference at the end of Section 2 (p. 9): the matching upper bound for $k\le p-1$ and the case $k\ge p$ “will be proven in Theorem 8” | Follows the status of the cases of Theorem 8 | The upper bound for $k\le p-1$ is Case 1 (not affected). The case $k\ge p$ is split between Case 2 (false as printed) and Case 3 (numerical conclusion remains valid). |
+| Forward reference in Section 5, after Lemma 1 (p. 9): the matching upper bound for $k\le p-1$ and the case $k\ge p$ “will be proven in Theorem 8” | Follows the status of the cases of Theorem 8 | The upper bound for $k\le p-1$ is Case 1 (not affected). The case $k\ge p$ is split between Case 2 (false as printed) and Case 3 (numerical conclusion remains valid). |
 | Theorem 8, middle branch (Case 2) | False as printed | Its upper-bound argument invokes Lemma 2(2), and $S_8(3,8)$ directly contradicts its value. |
 | Theorem 8 as one complete piecewise theorem | False as printed | One branch of a piecewise equality is false. |
 | Theorem 8, first branch (Case 1) | Not affected by this error | The written proof uses Lemma 2(1), not Lemma 2(2). |
@@ -554,7 +554,7 @@ proofs of Theorems 6 and 7 cite neither Lemma 2 nor Theorem 8.
 | Example 1: $S_8(4,8)=7$ | Value remains correct; the printed upper-bound explanation has two invalid steps | The displayed lower coloring is valid, and Lemma 1.1 gives the upper bound. The printed claim that no two numbers from $\lbrace 2,4,6,8\rbrace $ can belong to the same $8$-sum-free set modulo $8$ uses the false Lemma 2(2); it fails at the pair $\lbrace 2,6\rbrace $. The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\lbrace 1,3,5,7\rbrace $. |
 | Theorems 6 and 7 | No dependency on this error found in the written proofs | Their case arguments do not invoke Lemma 2(2). |
 | Theorems 9 and 10 | The dependency on Corollary 8 can be repaired; their numerical statements are not re-derived here | They invoke Corollary 8. Replacing that citation by the unaffected $i=1$ Case 1 and Case 3 arguments removes the path through Theorem 8 as a whole. |
-| Introduction (p. 3) and Concluding Remarks (p. 18), describing Theorem 8 as giving the values of $S_{p^i}(k,\ell)$ | Overstated as printed | They describe Theorem 8 as a whole, and its middle branch is false. |
+| Introduction (p. 3), the sentence before Lemma 2 (p. 10) and Concluding Remarks (p. 18), describing Theorem 8 as giving the values of $S_{p^i}(k,\ell)$ | Overstated as printed | They describe Theorem 8 as a whole, and its middle branch is false. |
 | Remark after Theorem 8: $S_4(k,\ell)=1$ for $k=1$ and $3$ for $k\ge2$, for even $\ell\ge3$ | Not affected by this error | At $p=2$, $i=2$ they come from Case 1 ($k=1$) and Case 3 ($k\ge2$). The value $3$ for $k\ge2$ also follows from Corollary 6.2, because $i(p-1)=2$; the value for $k=1$ is the source's. |
 | Remarks that Theorem 8 gives some values of $S_8(k,\ell)$ and $S_9(k,\ell)$ for $\ell\ge7$ or $\ell\ge8$ (pp. 12, 18) | Affected at $S_8(3,\ell)$ | For every even $\ell\ge8$ the printed middle branch gives $S_8(3,\ell)=5$, while Section 6.2 with $i=3$ gives $7$. The other values of $S_8$ and all values of $S_9$ are not re-derived here. |
 | Problem 1 | Unaffected | Correcting a claimed formula does not alter the questions as posed. |
@@ -566,8 +566,10 @@ use it. None of these entries is a new independent verification of every line
 of that item. Likewise, the surviving value in Example 1 does not rescue its
 singleton argument. Entries that assert a proved fact (Lemma 2(2) is false,
 the middle branch is false, the numerical conclusion of Case 3, the value of
-$S_8(3,\ell)$) rest on Sections 4 to 6.2; the other entries are dependency
-checks against the source text.
+$S_8(3,\ell)$, the value $3$ of $S_4(k,\ell)$ for $k\ge2$, and the facts about
+$\lbrace 2,6\rbrace $, $\lbrace 1,3,5,7\rbrace $ and $S_8(4,8)=7$ in the Example 1 row) rest on
+Sections 4 to 6.2; the remaining parts of the entries are dependency checks
+against the source text.
 
 # 9. Verification record and trust boundary
 
@@ -626,6 +628,7 @@ makes no mathematical claim.
 | Surviving and failed subcases of the printed mixing argument | PROVEN (pen-and-paper) | done | Sections 4.3 and 7.1 | No |
 | Example 1: the printed singleton inference is invalid | PROVEN (pen-and-paper) | done | Section 8, Example 1 row, with Theorem 5.1 for the class $\lbrace 1,3,5,7\rbrace $ | No |
 | Case 3 numerical conclusion from Corollary 6.2 | PROVEN (pen-and-paper) | done | Section 8, Case 3 row | No |
+| Section 8: the value $3$ of $S_4(k,\ell)$ for $k\ge2$; the failure of the printed Example 1 claim at $\lbrace 2,6\rbrace $; the bound $S_8(4,8)\le7$ | PROVEN (pen-and-paper) | done | Section 8, $S_4$ and Example 1 rows, with Corollary 6.2, Section 4.5 and Lemma 1.1 | No |
 | Downstream dependency entries | Checked against source | done | Section 8 | No |
 | Determine all lower-color prime-power values | OPEN; not claimed | open | Section 7.2 | No |
 | Formalize the full correction in Lean | Not done; not claimed | open | Section 9 | No |
