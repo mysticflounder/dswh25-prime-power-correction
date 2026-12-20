@@ -139,7 +139,7 @@ mathematical claim).
 ### F2: Claim 2, Lemma 2(2) is false
 - **Pass**: negative
 - **Location**: `:27-29`, `:285-330`
-- **Quote**: "The pair $a=2$, $b=6$ satisfies all hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but $\{2,6\}$ is $8$-sum-free modulo $8$."
+- **Quote**: "The pair $a=2$, $b=6$ satisfies all hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$."
 - **Stated label**: PROVEN (pen-and-paper)
 - **Evidence present**: The source's Lemma 2 (p.10) reads "Let p be a prime and a, b, i, l ∈ Z+. Suppose l ≥ p^i − 1 and l ≢ 1 (mod p)" and part 2 "If gcd(k1, p) = 1 = gcd(k2, p), a = k1 p^{j1}, b = k2 p^{j2} where j1, j2 ≥ 1, and 1 ≤ a < b ≤ p^i, then a and b do not belong to the same l-sum-free set modulo p^i." All hypotheses hold at (p,i,ℓ,a,b)=(2,3,8,2,6): 2=1·2, 6=3·2, gcd(1,2)=gcd(3,2)=1, j=1≥1, 1≤2<6≤8, 8≥7, 8≢1 (mod 2). §4.5: if exactly r of the eight summands are 6 and the other 8−r are 2, the sum is 16+4r, which is ≡0 (r even) or ≡4 (r odd) mod 8, so the residue set is {0,4}, disjoint from {2,6}. I re-checked this three ways (by hand; all 2^8 tuples; combinations-with-replacement), see "Computation record".
 - **Actual label**: PROVEN (pen-and-paper)
@@ -249,7 +249,7 @@ mathematical claim).
 ### F12: §8 Example 1 row
 - **Pass**: negative
 - **Location**: `:535`
-- **Quote**: "The claim that all of $2,4,6,8$ must be singletons uses the false Lemma 2(2). The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\{1,3,5,7\}$."
+- **Quote**: "The claim that all of $2,4,6,8$ must be singletons uses the false Lemma 2(2). The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\lbrace 1,3,5,7\rbrace $."
 - **Stated label**: SRC plus PROVEN (pen-and-paper)
 - **Evidence present**: Example 1 (pp.12–13) reads: "Notice that part 2 of Lemma 2 implies that no two numbers from {2, 4, 6, 8} can belong to the same 8-sum-free set modulo 8. Combining this with part 1 of Lemma 2, we infer that the only way to partition [1, 8] into sets that are 8-sum-free modulo 8 is to put each number in a singleton." The printed first step is pairwise separation of the numbers 2, 4, 6, 8; the singleton conclusion comes only after combining with part 1. The note's first sentence paraphrases step 1 as "all of 2,4,6,8 must be singletons". The second sentence (part 1 of Lemma 2 gives only a congruence mod p, so does not separate 1,3,5,7, and the same example's lower bound uses the safe class {1,3,5,7}) is correct and is a real observation: the printed inference contradicts the example's own coloring. The value S_8(4,8)=7 is correct (coloring {1,3,5,7},{2},{4},{6} is valid; Lemma 1.1 bounds above; also Corollary 6.2 with k=4≥3), and only the pair (2,6) among {2,4,6,8} breaks Lemma 2(2).
 - **Actual label**: SRC for the two invalid steps (verified); the paraphrase of step 1 is imprecise

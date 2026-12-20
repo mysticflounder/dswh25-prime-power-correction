@@ -211,7 +211,7 @@ mathematical claim).
 ### F7: Claims 2 and 3, §4.4–4.5 and Theorem 5.1
 - **Pass**: negative
 - **Location**: `:298-375`
-- **Quote**: "Thus $\{2,6\}$ is $8$-sum-free modulo $8$. This single set disproves the published Lemma 2(2)." and "$$\boxed{S_8(3,8)=7.}$$"
+- **Quote**: "Thus $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$. This single set disproves the published Lemma 2(2)." and "$$\boxed{S_8(3,8)=7.}$$"
 - **Stated label**: PROVEN (pen-and-paper)
 - **Evidence present**: Hypotheses of Lemma 2(2) at (p,i,ℓ,a,b) = (2,3,8,2,6) hold (source p. 10). The eight-fold sums from {2,6} are 16 + 4r, giving residues {0,4}, disjoint from {2,6}. Independent computations: iterated sumset, binary-exponentiation sumset and the literal multiset definition agree on all 5962 (subset, ℓ) tests with 0 disagreements; the full 3^N enumeration with the multiset test gives valid ≤3-colorings for N = 1, …, 7 (6 each for N = 4, …, 7, counting color names) and none for N = 8 and 9; the unique canonical partition of [1,7] is {1,3,5,7}, {2,6}, {4}. So S₈(3,8) = 7 without using the cap.
 - **Actual label**: PROVEN (pen-and-paper), also EMPIRICALLY VERIFIED on the scope above
@@ -244,7 +244,7 @@ mathematical claim).
 ### F10: Example 1 row  [resolves earlier F12]
 - **Pass**: negative
 - **Location**: `:548`
-- **Quote**: "The printed claim that no two numbers from $\{2,4,6,8\}$ can belong to the same $8$-sum-free set modulo $8$ uses the false Lemma 2(2); it fails at the pair $\{2,6\}$. The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\{1,3,5,7\}$."
+- **Quote**: "The printed claim that no two numbers from $\lbrace 2,4,6,8\rbrace $ can belong to the same $8$-sum-free set modulo $8$ uses the false Lemma 2(2); it fails at the pair $\lbrace 2,6\rbrace $. The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\lbrace 1,3,5,7\rbrace $."
 - **Stated label**: SRC + PROVEN-P (matrix row 16)
 - **Evidence present**: Source p. 13: "Notice that part 2 of Lemma 2 implies that no two numbers from {2, 4, 6, 8} can belong to the same 8-sum-free set modulo 8. Combining this with part 1 of Lemma 2, we infer that the only way to partition [1, 8] into sets that are 8-sum-free modulo 8 is to put each number in a singleton." The first printed step is correctly quoted. The second critique is correct as a statement about the derivation: from part 1 and part 2 alone, odd numbers can share a class, and granting part 2 the derivation yields at least five classes, not eight. The printed conclusion is true for [1,8] only vacuously (no partition of [1,8] into safe sets exists, by Lemma 1.1), so "does not follow" concerns the derivation, as the note says.
 - **Actual label**: SRC + PROVEN (pen-and-paper)

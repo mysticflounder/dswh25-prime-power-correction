@@ -50,7 +50,7 @@ Corollary 8 in Theorems 9 and 10 directly from this PDF (`pdftotext`).
 
 ### F2: Claim 2, Lemma 2(2) is false
 - **Location**: `:27-29`, `:270-315`
-- **Quote**: "Its supporting Lemma 2(2) is false. The pair $a=2$, $b=6$ satisfies all hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but $\{2,6\}$ is $8$-sum-free modulo $8$."
+- **Quote**: "Its supporting Lemma 2(2) is false. The pair $a=2$, $b=6$ satisfies all hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$."
 - **Stated label**: Proven (`:558-559`)
 - **Evidence present**: the hypothesis check at `:276-283` matches the source statement ("gcd(k1,p)=1=gcd(k2,p), a=k1p^{j1}, b=k2p^{j2} where j1,j2 ≥ 1, and 1 ≤ a < b ≤ p^i"). §4.5 computes the full sumset: 6r+2(8−r)=16+4r ≡ 0 or 4 (mod 8). This covers every repetition pattern. Both of my sum-free checkers agree that {2,6} is 8-sum-free mod 8.
 - **Actual label**: PROVEN (pen-and-paper)

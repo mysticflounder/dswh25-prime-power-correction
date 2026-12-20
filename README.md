@@ -38,7 +38,7 @@ Copied verbatim from the section "Exact target and status" of the note:
    $S_8(3,8)=5$.
 2. Its supporting Lemma 2(2) is false. The pair $a=2$, $b=6$ satisfies all
    hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but
-   $\{2,6\}$ is $8$-sum-free modulo $8$.
+   $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$.
 3. The correct value is
    $$\boxed{S_8(3,8)=7}.$$
 4. More generally, if $p$ is prime, $i\ge1$, and $p\nmid(\ell-1)$, then
@@ -153,14 +153,18 @@ The audit reports and the note name files of the private source project. In this
 
 This repository is assembled from a private working repository. The files below were copied on 2026-12-20 (UTC) from the source project's working copies.
 The licence is byte-identical. The note differs from the working copy in one sentence of
-§9 (the asserted rewrite: the project-internal file that records the SAT run is named in the
-working copy and is described here as a project-internal record that is not published).
-The three audit reports differ from the working copies only where they named private paths
-or tools (a local solver path, a local scratch directory, project-internal index commands),
-which are replaced by generic wording; no finding, verdict or label is changed. Every
-rewrite is asserted to match an exact number of times.
+§9 (the project-internal file that records the SAT run is named in the working copy and is
+described here as a project-internal record that is not published) and in the notation of
+its formulas: GitHub's Markdown drops the backslash of an escaped brace and one backslash
+of some line breaks, so `\{ \}` is written with the macros `\lbrace` and `\rbrace`, and two
+line breaks lose their optional `[3pt]` spacing or a following space. The three audit
+reports differ from the working copies where they named private paths or tools (a local
+solver path, a local scratch directory, project-internal index commands), which are
+replaced by generic wording, and in the same brace notation; no finding, verdict or label
+is changed. Every rewrite is asserted to match an exact number of times.
 
-The `.tex` and `.pdf` are generated from the Markdown note (pandoc 3.14, pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)) with the pandoc
+The `.tex` and `.pdf` are generated from the Markdown note with the sentence rewrite only,
+before the notation rewrites (pandoc 3.14, pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)), with the pandoc
 defaults (`pandoc note.md --standalone`, then two pdfLaTeX passes), with
 `SOURCE_DATE_EPOCH` set to 2026-12-19T00:00:00Z and `FORCE_SOURCE_DATE=1`. The assembly
 builds them twice in separate directories and requires identical bytes. The pdfLaTeX log
@@ -171,15 +175,15 @@ pandoc defaults are not changed, so the line runs into the right margin.
 
 SHA-256 values of the note:
 
-- Working copy in the source project, and the version published here before the one
-  rewrite: `c2563d04b6e4d3960da2104d32c8930183b38dab3e558f75c75f17850d39919c` (660 lines), the committed version of
+- Working copy in the source project, and the version published here before the
+  rewrites: `c2563d04b6e4d3960da2104d32c8930183b38dab3e558f75c75f17850d39919c` (660 lines), the committed version of
   2026-12-19 (`d3a875371`). The two earlier committed versions have SHA-256
   `cde4a9606f8cb7ccc74f6549c74663c40bd2dca0b09d60ee74896452821c5781` (2026-09-01, `792a1defd`) and
   `7ef8d4e0556e739df34e4a92cacb733840c6149b376d285de30d934a302be288` (2026-10-20, `da017251e`).
 - The first 2026-12-19 report pins the audited version `f6eb200e5e6b686cd6d6f2aa0b0ce9f5ea11d0a587feb53f3a01145c775811c7`, and the
   second pins `7b85ee991ad88f4780d8005d12c52528b5b1c499937b44b6f84d2cfbefb76839` (651 lines). Neither is a committed version
   of the note in the source project's history (checked against the three committed
-  versions above), and neither equals the note published here (659 lines). The
+  versions above), and neither equals the note published here (660 lines). The
   line numbers (`:NNN`) and the quotations of the reports refer to the audited versions,
   not to the copy in `paper/`. The 2026-10-11 report pins no SHA-256 of the note.
 - The note was edited after the second 2026-12-19 report (the final wording fixes), and
@@ -188,10 +192,10 @@ SHA-256 values of the note:
 | File | Copy | SHA-256 of the source (first 16 hex digits) | SHA-256 of the file here (first 16) |
 |---|---|---|---|
 | `LICENSE` | identical | `b40930bbcf80744c…` | `b40930bbcf80744c…` |
-| `paper/dswh25-prime-power-correction-note.md` | one sentence rewritten | `c2563d04b6e4d396…` | `34a184dd946a8e56…` |
-| `paper/skeptic-dswh25-prime-power-correction-note-2026-10-11.md` | private names rewritten | `a7d27bdf720b95f0…` | `79d4874a78d02ad0…` |
-| `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19.md` | private names rewritten | `ffedfa9a7054ada0…` | `9bc1c06f881bd8a7…` |
-| `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19-2.md` | private names rewritten | `41a2aa8f2497ed64…` | `2aa290e45d2fa48e…` |
+| `paper/dswh25-prime-power-correction-note.md` | one sentence and the math notation rewritten | `c2563d04b6e4d396…` | `ffe40fd32082ffeb…` |
+| `paper/skeptic-dswh25-prime-power-correction-note-2026-10-11.md` | private names and math notation rewritten | `a7d27bdf720b95f0…` | `c5c1f9f93f9670d4…` |
+| `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19.md` | private names and math notation rewritten | `ffedfa9a7054ada0…` | `95cda2092fcae948…` |
+| `paper/skeptic-dswh25-prime-power-correction-note-2026-12-19-2.md` | private names and math notation rewritten | `41a2aa8f2497ed64…` | `4127abd3c42966df…` |
 | `paper/dswh25-prime-power-correction-note.tex` | generated from the note | — | `71949b2ccec7b829…` |
 | `paper/dswh25-prime-power-correction-note.pdf` | generated from the note | — | `ddc0bbdbd9227e86…` |
 

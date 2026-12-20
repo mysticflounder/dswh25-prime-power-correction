@@ -26,7 +26,7 @@ This note establishes the following four claims.
    $S_8(3,8)=5$.
 2. Its supporting Lemma 2(2) is false. The pair $a=2$, $b=6$ satisfies all
    hypotheses of that lemma at $p=2$, $i=3$, and $\ell=8$, but
-   $\{2,6\}$ is $8$-sum-free modulo $8$.
+   $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$.
 3. The correct value is
    $$\boxed{S_8(3,8)=7}.$$
 4. More generally, if $p$ is prime, $i\ge1$, and $p\nmid(\ell-1)$, then
@@ -51,7 +51,7 @@ The summands may repeat. This matters throughout the subject: a single
 element can make its entire color class unsafe.
 
 The modular Schur number $S_m(k,\ell)$ is the largest $N\ge0$ for which
-$[1,N]=\{1,2,\ldots,N\}$ can be partitioned into at most $k$ sets, each
+$[1,N]=\lbrace 1,2,\ldots,N\rbrace $ can be partitioned into at most $k$ sets, each
 $\ell$-sum-free modulo $m$. Because empty colors are allowed, a partition into at most $k$ sets is a
 $k$-partition with some empty parts. These are the
 generalized Schur numbers modulo $m$ of Chappelon, Revuelta Marchena and
@@ -91,9 +91,9 @@ $$
 S_{p^i}(k,\ell)=
 \begin{cases}
 k,
-  &1\le k\le p-1,\quad i\ge1,\\[3pt]
+  &1\le k\le p-1,\quad i\ge1,\\
 up-1,
-  &k=p+(u-2),\quad i\ge2,\quad 2\le u\le p^{i-1},\\[3pt]
+  &k=p+(u-2),\quad i\ge2,\quad 2\le u\le p^{i-1},\\
 p^i-1,
   &k\ge p+(p^{i-1}-2),\quad i\ge1.
 \end{cases}
@@ -322,9 +322,9 @@ This verifies the failed congruence directly. It remains possible that some
 other mixture of $2$ and $6$, or the other choice of target, could still
 make the set unsafe. The next subsection rules that out completely.
 
-## 4.5 Direct verification that $\{2,6\}$ is safe
+## 4.5 Direct verification that $\lbrace 2,6\rbrace $ is safe
 
-Take any eight summands from $\{2,6\}$. If exactly $r$ of them are $6$,
+Take any eight summands from $\lbrace 2,6\rbrace $. If exactly $r$ of them are $6$,
 then the other $8-r$ are $2$, where $0\le r\le8$. Their sum is
 
 $$6r+2(8-r)=16+4r.$$
@@ -333,10 +333,10 @@ When $r$ is even, this is congruent to $0$ modulo $8$. When $r$ is odd, it
 is congruent to $4$ modulo $8$. Therefore the entire eight-fold sumset has
 residue set
 
-$$8\{2,6\}=\{0,4\}\pmod8.$$
+$$8\lbrace 2,6\rbrace =\lbrace 0,4\rbrace \pmod8.$$
 
-Neither possible target, $2$ or $6$, belongs to $\{0,4\}$ modulo $8$.
-Thus $\{2,6\}$ is $8$-sum-free modulo $8$. This single set disproves the
+Neither possible target, $2$ or $6$, belongs to $\lbrace 0,4\rbrace $ modulo $8$.
+Thus $\lbrace 2,6\rbrace $ is $8$-sum-free modulo $8$. This single set disproves the
 published Lemma 2(2).
 
 # 5. The exact correction at modulus eight
@@ -350,9 +350,9 @@ $$\boxed{S_8(3,8)=7.}$$
 For the lower bound, partition $[1,7]$ into
 
 $$
-C_1=\{1,3,5,7\},\qquad
-C_2=\{2,6\},\qquad
-C_3=\{4\}.
+C_1=\lbrace 1,3,5,7\rbrace ,\qquad
+C_2=\lbrace 2,6\rbrace ,\qquad
+C_3=\lbrace 4\rbrace .
 \tag{5.1}
 $$
 
@@ -389,14 +389,14 @@ For a nonzero integer $x$ with $1\le x<p^i$, let $v_p(x)$ be the largest
 integer $j$ such that $p^j$ divides $x$. Since $x$ is not divisible by
 $p^i$, its valuation satisfies $0\le j\le i-1$. After removing $p^j$, the
 integer $x/p^j$ is not divisible by $p$, so it has a unique nonzero residue
-$r\in\{1,\ldots,p-1\}$ modulo $p$.
+$r\in\lbrace 1,\ldots,p-1\rbrace $ modulo $p$.
 
 For $0\le j\le i-1$ and $1\le r\le p-1$, define
 
 $$
 C_{j,r}=
-\left\{x\in[1,p^i-1]:
-v_p(x)=j\text{ and }\frac{x}{p^j}\equiv r\pmod p\right\}.
+\left\lbrace x\in[1,p^i-1]:
+v_p(x)=j\text{ and }\frac{x}{p^j}\equiv r\pmod p\right\rbrace .
 \tag{6.1}
 $$
 
@@ -460,10 +460,11 @@ just the exact $2$-adic valuation layers. At $i=3$ they are
 
 $$
 \begin{array}{c|c|c}
-j&\text{condition}&C_{j,1}\\ \hline
-0&x\text{ odd}&\{1,3,5,7\}\\
-1&2\mid x,\ 4\nmid x&\{2,6\}\\
-2&4\mid x,\ 8\nmid x&\{4\}.
+j&\text{condition}&C_{j,1}\\
+\hline
+0&x\text{ odd}&\lbrace 1,3,5,7\rbrace \\
+1&2\mid x,\ 4\nmid x&\lbrace 2,6\rbrace \\
+2&4\mid x,\ 8\nmid x&\lbrace 4\rbrace .
 \end{array}
 $$
 
@@ -543,14 +544,14 @@ proofs of Theorems 6 and 7 cite neither Lemma 2 nor Theorem 8.
 | Item in D'orville--Sim--Wong--Ho | Status after this correction | Reason |
 |---|---|---|
 | Lemma 2(1) | Not affected by this error | Its written proof uses the congruence (2), $\gcd(b-a,p^i)=1$ and $t\le p^i-1\le\ell$, and does not use part 2. |
-| Lemma 2(2) | False as printed | $\{2,6\}$ at $(p,i,\ell)=(2,3,8)$ satisfies its hypotheses and is safe. |
+| Lemma 2(2) | False as printed | $\lbrace 2,6\rbrace $ at $(p,i,\ell)=(2,3,8)$ satisfies its hypotheses and is safe. |
 | Forward reference at the end of Section 2 (p. 9): the matching upper bound for $k\le p-1$ and the case $k\ge p$ “will be proven in Theorem 8” | Follows the status of the cases of Theorem 8 | The upper bound for $k\le p-1$ is Case 1 (not affected). The case $k\ge p$ is split between Case 2 (false as printed) and Case 3 (numerical conclusion remains valid). |
 | Theorem 8, middle branch (Case 2) | False as printed | Its upper-bound argument invokes Lemma 2(2), and $S_8(3,8)$ directly contradicts its value. |
 | Theorem 8 as one complete piecewise theorem | False as printed | One branch of a piecewise equality is false. |
 | Theorem 8, first branch (Case 1) | Not affected by this error | The written proof uses Lemma 2(1), not Lemma 2(2). |
 | Theorem 8, final branch (Case 3) | Numerical conclusion remains valid | Its construction reaches $p^i-1$, and the universal modulus cap supplies the matching upper bound. The conclusion also follows from Corollary 6.2, because $p^{i-1}-1=(p-1)(1+p+\cdots+p^{i-2})$, where the sum has $i-1$ terms (none for $i=1$), each at least $1$, so $p+p^{i-1}-2\ge(p-1)+(p-1)(i-1)=i(p-1)$. This does not assert that its stated color threshold is minimal. |
 | Corollary 8 for prime moduli | Its statement can be derived from the unaffected Case 1 and Case 3 arguments; its printed dependency on Theorem 8 as a whole should be repaired | It specializes to $i=1$, where the disputed middle branch is absent. Because the printed derivation cites Theorem 8 as a whole, it should instead cite the unaffected Case 1 and Case 3 arguments directly. |
-| Example 1: $S_8(4,8)=7$ | Value remains correct; the printed upper-bound explanation has two invalid steps | The displayed lower coloring is valid, and Lemma 1.1 gives the upper bound. The printed claim that no two numbers from $\{2,4,6,8\}$ can belong to the same $8$-sum-free set modulo $8$ uses the false Lemma 2(2); it fails at the pair $\{2,6\}$. The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\{1,3,5,7\}$. |
+| Example 1: $S_8(4,8)=7$ | Value remains correct; the printed upper-bound explanation has two invalid steps | The displayed lower coloring is valid, and Lemma 1.1 gives the upper bound. The printed claim that no two numbers from $\lbrace 2,4,6,8\rbrace $ can belong to the same $8$-sum-free set modulo $8$ uses the false Lemma 2(2); it fails at the pair $\lbrace 2,6\rbrace $. The printed inference that every number of $[1,8]$ must then be a singleton does not follow even if Lemma 2(2) is granted: part 1 of Lemma 2 says only that two elements of one class are congruent modulo $p$, so it does not separate $1,3,5,7$, which lie in the safe class $\lbrace 1,3,5,7\rbrace $. |
 | Theorems 6 and 7 | No dependency on this error found in the written proofs | Their case arguments do not invoke Lemma 2(2). |
 | Theorems 9 and 10 | The dependency on Corollary 8 can be repaired; their numerical statements are not re-derived here | They invoke Corollary 8. Replacing that citation by the unaffected $i=1$ Case 1 and Case 3 arguments removes the path through Theorem 8 as a whole. |
 | Introduction (p. 3) and Concluding Remarks (p. 18), describing Theorem 8 as giving the values of $S_{p^i}(k,\ell)$ | Overstated as printed | They describe Theorem 8 as a whole, and its middle branch is false. |
@@ -614,7 +615,7 @@ makes no mathematical claim.
 | State the printed dismissal of the case $p\mid A$ | Checked against source | done | Section 4.2, with the printed sentence quoted | Yes |
 | Show that this dismissal does not establish Lemma 2(2) | PROVEN (pen-and-paper) | done | Section 4.2 with Lemma 3.1, and Sections 4.4 and 4.5 | Yes |
 | Check every hypothesis of the counterexample | PROVEN (pen-and-paper) | done | Section 4.4 | Yes |
-| Prove $\{2,6\}$ is safe, including all repetitions | PROVEN (pen-and-paper) | done | Section 4.5 | Yes |
+| Prove $\lbrace 2,6\rbrace $ is safe, including all repetitions | PROVEN (pen-and-paper) | done | Section 4.5 | Yes |
 | Construct a valid three-coloring of $[1,7]$ | PROVEN (pen-and-paper) | done | Theorem 5.1 | Yes |
 | Universal cap: for every $m\ge2$, no partition of $[1,N]$ with $N\ge m$ into $\ell$-sum-free classes modulo $m$ exists | PROVEN (pen-and-paper) | done | Lemma 1.1 | Yes |
 | The same cap, for general $m$, in Lean | PROVEN (Lean) | done | Declaration named in Section 9 | No (Lemma 1.1 stands without it) |
@@ -623,7 +624,7 @@ makes no mathematical claim.
 | Prove the corrected high-color prime-power formula | PROVEN (pen-and-paper) | done | Corollary 6.2 | Yes for the general correction |
 | Show infinitely many disagreements with the printed branch | PROVEN (pen-and-paper) | done | Section 6.2 | No for the smallest counterexample |
 | Surviving and failed subcases of the printed mixing argument | PROVEN (pen-and-paper) | done | Sections 4.3 and 7.1 | No |
-| Example 1: the printed singleton inference is invalid | PROVEN (pen-and-paper) | done | Section 8, Example 1 row, with Theorem 5.1 for the class $\{1,3,5,7\}$ | No |
+| Example 1: the printed singleton inference is invalid | PROVEN (pen-and-paper) | done | Section 8, Example 1 row, with Theorem 5.1 for the class $\lbrace 1,3,5,7\rbrace $ | No |
 | Case 3 numerical conclusion from Corollary 6.2 | PROVEN (pen-and-paper) | done | Section 8, Case 3 row | No |
 | Downstream dependency entries | Checked against source | done | Section 8 | No |
 | Determine all lower-color prime-power values | OPEN; not claimed | open | Section 7.2 | No |
@@ -638,8 +639,8 @@ solution. The published proof treats that outcome as excluding the
 coefficient case, even though the coefficient case occurs for numbers with
 the same $p$-adic valuation and the same normalized residue modulo $p$.
 
-At modulus $8$, those numbers form the safe class $\{2,6\}$. Together with
-the odd residues and $\{4\}$, it yields a three-coloring of $[1,7]$ and the
+At modulus $8$, those numbers form the safe class $\lbrace 2,6\rbrace $. Together with
+the odd residues and $\lbrace 4\rbrace $, it yields a three-coloring of $[1,7]$ and the
 exact correction $S_8(3,8)=7$.
 
 The same structure extends to every prime power. Partitioning by valuation
