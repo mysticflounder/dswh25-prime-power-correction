@@ -183,7 +183,7 @@ The audit reports and the note name files of the private source project. In this
 
 ## Provenance
 
-This repository is assembled from a private working repository. The files below were copied on 2026-12-20 (UTC) from the source project's working copies.
+This repository is assembled from a private working repository. The files below were copied on 2026-12-21 (UTC) from the source project's working copies.
 The licence is byte-identical. The note differs from the working copy in one sentence of
 §9 (the project-internal file that records the SAT run is named in the working copy and is
 described here as a project-internal record that is not published) and in the notation of
@@ -243,7 +243,9 @@ Archive: Zenodo, DOI [10.5281/zenodo.25440463](https://doi.org/10.5281/zenodo.25
 versions). Version 1.0.0 (release `v1.0.0`):
 [10.5281/zenodo.25440464](https://doi.org/10.5281/zenodo.25440464). The archived `v1.0.0`
 snapshot predates these DOI lines; apart from the README and `CITATION.cff` it holds the same
-files. `CITATION.cff` gives the DOI of all versions.
+files. `CITATION.cff` gives the DOI of all versions. `.zenodo.json` holds the Zenodo metadata of
+a release (resource type Preprint); Zenodo uses it instead of `CITATION.cff` for the archive
+record, and `CITATION.cff` serves the citation box of this repository.
 
 ## License
 

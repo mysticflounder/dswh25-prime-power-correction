@@ -1,0 +1,17 @@
+{
+  "title": "A correction to a prime-power formula for modular Schur numbers",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "McKenna, Adam"
+    }
+  ],
+  "license": "apache2.0",
+  "keywords": [
+    "modular Schur numbers",
+    "sum-free sets",
+    "prime-power moduli",
+    "correction"
+  ]
+}
